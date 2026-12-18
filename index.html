@@ -29,6 +29,7 @@ section{padding:64px 0}.section-head{max-width:760px;margin-bottom:29px}h2{font-
 @media(max-width:850px){nav{display:none}.hero-grid{grid-template-columns:1fr;gap:28px}.hero{padding:48px 0}.grid{grid-template-columns:repeat(2,1fr)}.nav-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.port{max-width:300px}.nav-grid figure:last-child .nav-caption{text-align:center}}
 @media(max-width:520px){.wrap{width:calc(100% - 32px)}.bar{min-height:66px;gap:10px}.brand{font-size:15px;gap:8px}.brand img{width:34px}.small{padding:6px 10px;font-size:12px}.hero{padding:38px 0}.lead{font-size:18px}.actions .btn{width:100%}section{padding:42px 0}.grid{grid-template-columns:1fr}.preview,.card{padding:18px}.bottom{padding:20px}.community .btn{flex:1 1 100%}.total{font-size:36px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}.consent{position:fixed;z-index:10;right:16px;bottom:16px;width:min(440px,calc(100% - 32px));padding:18px;background:#17212c;border:1px solid #526575;border-radius:12px;box-shadow:0 8px 28px #0009}.consent p{font-size:14px;margin:6px 0 12px;color:#d2dce5}.consent-actions{display:flex;gap:10px;flex-wrap:wrap}.consent button{font:inherit;cursor:pointer;flex:1;min-height:42px;padding:8px 12px;font-size:14px}.privacy-control{background:none;border:0;text-decoration:underline;color:var(--muted);font:inherit;cursor:pointer;padding:0}.privacy-control:focus-visible,.consent button:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}.consent a{color:var(--aqua)}
 </style>
 </head>
 <body>
@@ -49,8 +50,68 @@ section{padding:64px 0}.section-head{max-width:760px;margin-bottom:29px}h2{font-
 <figure><div class="shot port"><img src="./nav-digital.webp" width="546" height="1044" loading="lazy" alt="Вертикальный цифровой пульт навигатора"><img class="patch" src="./nav-digital-clean.webp" width="907" height="1734" loading="lazy" alt="" aria-hidden="true"></div><figcaption class="nav-caption"><strong>Цифровой пульт</strong>Компактный вертикальный режим.</figcaption></figure></div></div></section>
 <section id="start"><div class="wrap"><div class="section-head"><h2>Начать можно прямо сейчас</h2><p>Откройте приложение в браузере. При желании добавьте его на главный экран устройства.</p></div><div class="steps"><article class="card"><h3>Android</h3><p>Откройте приложение в Chrome и в меню браузера выберите установку или добавление на главный экран, если доступно.</p></article><article class="card"><h3>iPhone</h3><p>В Safari откройте меню «Поделиться» и выберите «На экран Домой».</p></article><article class="card"><h3>Компьютер</h3><p>Работайте в браузере или используйте установку веб-приложения, если браузер её поддерживает.</p></article></div></div></section>
 <section style="padding-top:0"><div class="wrap"><div class="bottom"><h2>Расчётка ЛБ — всегда под рукой</h2><p>Открывайте приложение, узнавайте об обновлениях и общайтесь с коллегами в сообществах проекта.</p><div class="community"><a class="btn" href="https://lbzp.pages.dev/">Открыть приложение ↗</a><a class="btn outline" href="https://t.me/zplbr"><img src="./channel-telegram.png" width="23" height="23" alt="">Telegram</a><a class="btn outline" href="https://max.ru/channel_zplbr"><img src="./channel-max.png" width="23" height="23" alt="">MAX</a></div></div>
-<div class="legal"><p>«Расчётка ЛБ» — независимый информационный проект. Не является официальным продуктом ОАО «РЖД» и не представляет интересы работодателя.</p><details><summary>Условия использования страницы</summary><p> Результаты расчётов носят справочный характер; при расхождениях необходимо сверяться с действующими нормативами и официальным расчётным листком.</p><p>На этой информационной странице нет форм регистрации, оплаты или загрузки расчётных листков и нет подключённых счётчиков аналитики. Для использования приложения действуют его собственные условия. Внешние площадки могут обрабатывать данные согласно своим правилам.</p></details></div></div></section>
+<div class="legal"><p>«Расчётка ЛБ» — независимый информационный проект. Не является официальным продуктом ОАО «РЖД» и не представляет интересы работодателя.</p><details><summary>Условия использования страницы</summary><p> Результаты расчётов носят справочный характер; при расхождениях необходимо сверяться с действующими нормативами и официальным расчётным листком.</p><p>На этой странице нет форм регистрации, оплаты или загрузки расчётных листков. По вашему согласию Яндекс Метрика собирает статистику посещений и переходов в приложение, Telegram и MAX; сервис может использовать cookies и технические данные браузера. Вебвизор, карта кликов и электронная коммерция в коде счётчика не включены. Вы можете отказаться от аналитики или изменить выбор внизу страницы. Отказ не ограничивает доступ к сайту. Подробнее: <a href="https://yandex.ru/legal/confidential/">Политика конфиденциальности Яндекса</a>. Для приложения и внешних площадок действуют их собственные условия.</p></details></div></div></section>
 </main>
-<footer><div class="wrap foot"><span>© SW 2027. Все права на оригинальные материалы проекта защищены.</span><a href="https://lbzp.pages.dev/">Расчётка ЛБ ↗</a></div></footer>
+<footer><div class="wrap foot"><span>© SW 2027. Все права на оригинальные материалы проекта защищены.</span><button type="button" class="privacy-control" id="privacy-control" hidden>Настройки аналитики</button><a href="https://lbzp.pages.dev/">Расчётка ЛБ ↗</a></div></footer>
+<aside id="analytics-consent" class="consent" aria-label="Настройки аналитики" hidden>
+<strong>Помогите улучшить сайт</strong>
+<p>С вашего разрешения Яндекс Метрика будет собирать статистику посещений и переходов. Можно отказаться — сайт продолжит работать.</p>
+<div class="consent-actions"><button id="analytics-accept" class="btn" type="button">Разрешить</button><button id="analytics-decline" class="btn outline" type="button">Отказаться</button></div>
+</aside>
+<script>
+(function(){
+ "use strict";
+ const ID=115195293, KEY="sw_raschetka_lb_analytics_v1";
+ const panel=document.getElementById("analytics-consent");
+ const control=document.getElementById("privacy-control");
+ const goals={"https://lbzp.pages.dev/":"open_app","https://t.me/zplbr":"open_telegram","https://max.ru/channel_zplbr":"open_max"};
+ let choice=null, started=false;
+ try {choice=localStorage.getItem(KEY);} catch(_){}
+ if(choice!=="yes" && choice!=="no") {try {choice=sessionStorage.getItem(KEY);} catch(_){}}
+ function save(value){
+   choice=value;
+   try {localStorage.setItem(KEY,value);} catch(_){try {sessionStorage.setItem(KEY,value);} catch(__){}}
+ }
+ function start(){
+   if(started || choice!=="yes") return;
+   started=true;
+   window.ym=window.ym||function(){(window.ym.a=window.ym.a||[]).push(arguments);};
+   window.ym.l=+new Date();
+   const tag=document.createElement("script");
+   tag.async=true;
+   tag.src="https://mc.yandex.ru/metrika/tag.js?id="+ID;
+   document.head.appendChild(tag);
+   window.ym(ID,"init",{ssr:true,clickmap:false,webvisor:false,trackLinks:false,accurateTrackBounce:true});
+ }
+ document.getElementById("analytics-accept").addEventListener("click",function(){
+   save("yes"); panel.hidden=true; start();
+ });
+ document.getElementById("analytics-decline").addEventListener("click",function(){
+   save("no"); panel.hidden=true;
+   if(started) location.reload();
+ });
+ control.hidden=false;
+ control.addEventListener("click",function(){panel.hidden=!panel.hidden;});
+ if(choice==="yes") start();
+ else if(choice!=="no") panel.hidden=false;
+ document.addEventListener("click",function(event){
+   if(choice!=="yes"||!started||typeof window.ym!=="function"||event.defaultPrevented) return;
+   const target=event.target.closest && event.target.closest("a[href]");
+   if(!target)return;
+   const goal=goals[target.getAttribute("href")];
+   if(!goal)return;
+   if(event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || (target.target && target.target!=="_self")){
+      window.ym(ID,"reachGoal",goal);
+      return;
+   }
+   event.preventDefault();
+   let done=false;
+   const redirect=function(){if(done)return; done=true; location.assign(target.href);};
+   const timeout=setTimeout(redirect,350);
+   try {window.ym(ID,"reachGoal",goal,{},function(){clearTimeout(timeout);redirect();});}
+   catch(_){clearTimeout(timeout);redirect();}
+ });
+})();
+</script>
 </body>
 </html>
